@@ -1,0 +1,11 @@
+# Rust / Soroban build output
+target/
+**/target/
+
+# OS / editor cruft
+.DS_Store
+Thumbs.db
+*.log
+
+# Node (if tooling is added later)
+node_modules/
